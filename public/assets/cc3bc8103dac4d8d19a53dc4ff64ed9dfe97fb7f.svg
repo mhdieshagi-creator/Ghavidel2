@@ -1,0 +1,17 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 1439 695.842" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Background">
+<mask id="mask0_26_2578" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="1439" height="696">
+<rect id="Background_2" width="1439" height="695.842" fill="var(--fill-0, #C4C4C4)"/>
+</mask>
+<g mask="url(#mask0_26_2578)">
+<path id="Ellipse" opacity="0.06" d="M1430.01 -518.93C1668.32 -518.93 1861.96 -297.693 1861.96 -24.1973C1861.96 249.298 1668.32 470.535 1430.01 470.535C1191.69 470.535 998.059 249.298 998.059 -24.1973C998.059 -297.693 1191.69 -518.93 1430.01 -518.93Z" stroke="url(#paint0_linear_26_2578)" stroke-width="4"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_26_2578" x1="1430.01" y1="-520.93" x2="1430.01" y2="472.535" gradientUnits="userSpaceOnUse">
+<stop stop-color="#A6E1FC"/>
+<stop offset="0.425" stop-color="#5B8EF7"/>
+<stop offset="0.965" stop-color="#6965F6"/>
+</linearGradient>
+</defs>
+</svg>

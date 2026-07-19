@@ -1,0 +1,148 @@
+@import url("https://farsifont.github.io/css/iranyekan.css");
+@import url("https://farsifont.github.io/css/irannastaliq.css");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: IranYekan, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-nastaliq: IranNastaliq, "Urdu Typesetting", "Scheherazade", IranYekan, serif;
+  --color-primary: #FF6B35;
+  --color-secondary: #003049;
+  --color-primary-light: rgba(255, 107, 53, 0.08);
+  --color-secondary-light: rgba(0, 48, 73, 0.06);
+  --color-primary-dark: #003049;
+  --color-accent-gold: #FF6B35;
+  --color-accent-gold-hover: #e05a2b;
+  --color-accent-orange: #FF6B35;
+  --color-bg-surface: #F8F9FA;
+  --color-text-heading: #003049;
+  --color-text-body: #212529;
+  --color-text-muted: #6C757D;
+  --color-status-error: #DC2626;
+  --color-status-success: #059669;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.9;
+  background-color: #FFFFFF;
+  color: #212529;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbars and styling for premium look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F8F9FA;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF6B35;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #003049;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+.animate-shake {
+  animation: shake 0.2s ease-in-out 2;
+}
+
+/* Modern Persian & Iranian Minimal Aesthetics */
+.bg-persian-glow {
+  background-image: radial-gradient(circle at top right, rgba(255, 107, 53, 0.05), transparent 45%),
+                    radial-gradient(circle at bottom left, rgba(0, 48, 73, 0.04), transparent 55%);
+  background-attachment: fixed;
+}
+
+.iranian-arch {
+  border-radius: 160px 160px 24px 24px;
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.4) 50%, transparent);
+}
+
+.persian-card-glow {
+  box-shadow: none;
+}
+
+/* Iconly-Style Premium Soft Curved Icons & Micro-animations */
+svg.lucide {
+  stroke-width: 2.25px !important; /* Chunky and soft stroke weight */
+  stroke-linecap: round !important;
+  stroke-linejoin: round !important;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), stroke 0.2s ease, opacity 0.2s ease;
+}
+
+/* Hover micro-animations for high-end UI response */
+.group:hover svg.lucide-compass {
+  transform: rotate(30deg) scale(1.05);
+}
+
+.group:hover svg.lucide-shopping-cart,
+.group:hover svg.lucide-shopping-bag {
+  transform: translateY(-2px) scale(1.05);
+}
+
+.group:hover svg.lucide-arrow-left {
+  transform: translateX(-4px);
+}
+
+.group:hover svg.lucide-play,
+.group:hover svg.lucide-play-circle {
+  transform: scale(1.1);
+}
+
+.group:hover svg.lucide-user {
+  transform: scale(1.08);
+}
+
+
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.font-nastaliq {
+  font-family: IranNastaliq, "Urdu Typesetting", "Scheherazade", IranYekan, serif !important;
+  line-height: 2.2 !important;
+}
+
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #printable-receipt, #printable-receipt * {
+    visibility: visible !important;
+  }
+  #printable-receipt {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    width: 100% !important;
+    max-width: 480px !important;
+    box-shadow: none !important;
+    border: none !important;
+    background: white !important;
+  }
+}
+
